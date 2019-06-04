@@ -81,24 +81,25 @@ Inside each block, there are a few advanced settings you may want to tweak to yo
 
 ##### JobType
 Job type is reserved for smart mining configuration. This is not supported in Xirorig v0.0.1.1.
-0 = Random (Doing all operator)
-1 = Addition (Doing only addition)
-2 = Subtraction (Doing only subtraction)
-3 = Multiplication (Doing only Multiplication)
-4 = Division (Doing only Division)
-5 = Modulus (Doing only Modulus)
+
+0. = Random (Doing all operator)
+1. = Addition (Doing only addition)
+2. = Subtraction (Doing only subtraction)
+3. = Multiplication (Doing only Multiplication)
+4. = Division (Doing only Division)
+5. = Modulus (Doing only Modulus)
 
 ##### ThreadPriority
-0 = Low
-1 = Below Normal
-2 = Normal
-3 = Above Normal
-4 = High
+0. = Low
+1. = Below Normal
+2. = Normal
+3. = Above Normal
+4. = High
 
 ##### MiningPriority
-0 = Prefer Shares over Blocks
-1 = Normal behavior
-2 = Prefer Blocks over Shares
+0. = Prefer Shares over Blocks
+1. = Normal behavior
+2. = Prefer Blocks over Shares
 
 ##### ShareRange
 This setting allow the threads to share the range so that each thread runs at a smaller range to mine on.

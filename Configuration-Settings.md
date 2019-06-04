@@ -98,7 +98,7 @@ Job type is reserved for smart mining configuration. This is not supported in Xi
 
 ##### MiningPriority
 0. = Prefer Shares over Blocks
-1. = Normal Behaviour
+1. = Normal Behavior
 2. = Prefer Blocks over Shares
 
 ##### ShareRange

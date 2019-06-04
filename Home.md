@@ -1,1 +1,1 @@
-How to configure Xirorig
+[Configuration Settings/Options](Configuration-Settings)

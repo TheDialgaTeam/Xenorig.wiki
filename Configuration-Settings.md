@@ -103,4 +103,4 @@ Job type is reserved for smart mining configuration. This is not supported in Xi
 
 ##### ShareRange
 This setting allow the threads to share the range so that each thread runs at a smaller range to mine on.
-By setting it to false, it will always do the full range from 2 to the block difficulty. You may want to fine tune this.
+By setting it to false, it will always do the full range from 2 to the block difficulty/job difficulty depending on the mining priority. You may want to fine tune this.

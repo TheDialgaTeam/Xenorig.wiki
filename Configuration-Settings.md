@@ -50,6 +50,7 @@ This is a safe mode setting. By default, it will be set to true which will only 
 
 ### Mining Mode (Mode)
 This allow you to change the mining mode of the miner.
+
 0. = Solo
 1. = Solo Proxy (Not implemented)
 2. = Pool

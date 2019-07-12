@@ -116,7 +116,7 @@ Each block of { } is equal to 1 thread.
 Inside each block, there are a few advanced settings you may want to tweak to your preference.
 
 ##### JobType
-Job type is reserved for smart mining configuration. This is not supported in Xirorig v0.0.1.1.
+Job type is reserved for smart mining configuration. This is not supported in Xirorig v0.0.2.4.
 
 0. = Random (Doing all operator)
 1. = Addition (Doing only addition)
